@@ -1,0 +1,11 @@
+{
+  "name": "youtube-transcriber-worker",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply transcriber-db"
+  },
+  "dependencies": {}
+}

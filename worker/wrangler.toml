@@ -1,0 +1,15 @@
+name = "youtube-transcriber"
+main = "src/index.js"
+compatibility_date = "2025-04-16"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "transcriber-db"
+database_id = ""
+
+[[r2_buckets]]
+binding = "TRANSCRIPTS"
+bucket_name = "transcripts"
+
+[ai]
+binding = "AI"
